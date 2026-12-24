@@ -5,13 +5,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastodon.thivinfo.com.ico",
     "slug": "mastodon",
     "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "78.69%",
-    "uptimeWeek": "94.12%",
-    "uptimeMonth": "98.48%",
-    "uptimeYear": "98.24%",
+    "uptime": "99.06%",
+    "uptimeDay": "70.06%",
+    "uptimeWeek": "92.88%",
+    "uptimeMonth": "98.20%",
+    "uptimeYear": "98.22%",
     "time": 4575,
-    "timeDay": 557,
+    "timeDay": 586,
     "timeWeek": 618,
     "timeMonth": 768,
     "timeYear": 5081,
@@ -63,7 +63,7 @@
       "2026-12-07": 71,
       "2026-12-22": 286,
       "2026-12-23": 307,
-      "2026-12-24": 0
+      "2026-12-24": 124
     }
   },
   {
@@ -78,7 +78,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.61%",
     "time": 914,
-    "timeDay": 591,
+    "timeDay": 561,
     "timeWeek": 620,
     "timeMonth": 844,
     "timeYear": 856,
