@@ -4,15 +4,15 @@
     "url": "https://mastodon.thivinfo.com/",
     "icon": "https://icons.duckduckgo.com/ip3/mastodon.thivinfo.com.ico",
     "slug": "mastodon",
-    "status": "down",
-    "uptime": "99.06%",
-    "uptimeDay": "98.87%",
-    "uptimeWeek": "94.68%",
-    "uptimeMonth": "97.26%",
-    "uptimeYear": "98.20%",
+    "status": "up",
+    "uptime": "99.03%",
+    "uptimeDay": "81.81%",
+    "uptimeWeek": "92.26%",
+    "uptimeMonth": "96.66%",
+    "uptimeYear": "98.15%",
     "time": 4566,
-    "timeDay": 498,
-    "timeWeek": 682,
+    "timeDay": 622,
+    "timeWeek": 676,
     "timeMonth": 737,
     "timeYear": 5071,
     "dailyMinutesDown": {
@@ -63,7 +63,8 @@
       "2026-12-23": 307,
       "2026-12-24": 480,
       "2026-12-25": 40,
-      "2026-12-30": 16
+      "2026-12-30": 75,
+      "2026-12-31": 203
     }
   },
   {
@@ -78,10 +79,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "75.61%",
     "time": 889,
-    "timeDay": 656,
-    "timeWeek": 760,
-    "timeMonth": 836,
-    "timeYear": 853,
+    "timeDay": 0,
+    "timeWeek": 793,
+    "timeMonth": 829,
+    "timeYear": 854,
     "dailyMinutesDown": {
       "2026-02-01": 33,
       "2026-03-31": 28,
